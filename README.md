@@ -12,8 +12,8 @@
 - **Project Title:** Cultural Museum Activity Book
 - **Class:** II B.Sc.IT - A
 - **Current Version:** `1.0.0`
-- **GitHub Repository:** https://github.com/METRONIQ6/Museora
-- **Release APK:** https://github.com/METRONIQ6/Museora/releases/tag/v1.0.0 (`releases/Museora-v1.0.0.apk`)
+- **GitHub Repository:** https://github.com/bdinesh7667-ai/Museora
+- **Release APK:** `releases/Museora-v1.0.0.apk` (also see [GitHub Releases](https://github.com/bdinesh7667-ai/Museora/releases))
 - **Development Prompts (A–Z):** See [PROMPTS.md](PROMPTS.md)
 
 ---
